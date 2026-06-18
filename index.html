@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de Héroe contra Villano</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <main id="cuerpo">
+    <header id="juego">
+        <h1>Juego de <strong>Héroe</strong> contra <strong>Villano</strong></h1>
+        <h2>Reglas</h2>
+        <p>El juego consiste en una batalla entre un <strong>héroe</strong> y un <strong>villano</strong>. 
+            Cada jugador inicia con 10 puntos de vida. 
+            El héroe comienza la partida lanzando el dado; el número obtenido 
+            representa el <strong>daño</strong> que inflige al villano y se descuenta de sus 
+            puntos de vida. Luego es el turno del villano, quien lanza el dado 
+            y causa al héroe un daño equivalente al número obtenido.
+            Los turnos continúan alternándose hasta que uno de los jugadores 
+            reduzca los puntos de vida de su oponente a cero. El ganador 
+            será quien logre derrotar a su adversario.</p>
+    </header>
+    <article id="players">
+        <h2>Ingrese los nombres de los jugadores</h2>
+        <form id="ingresoJugadores">
+            <fieldset>
+                <legend>Datos de los Jugadores</legend>
+            <label for="heroe">Nombre del Héroe:</label>
+            <input type="text" id="heroe" name="heroe" required>
+            <label for="villano">Nombre del Villano:</label>
+            <input type="text" id="villano" name="villano" value="Guilmar" required>
+            <button type="button" id="registrar">Iniciar Juego</button>
+            </fieldset>
+        </form>
+    </article>
+    <section id="datosGenerales">
+        <h2>Datos Generales del Juego</h2>
+        <h3>Jugadores Registrados</h3>
+        <form id="datosJuego">
+            <fieldset class="datosGenerales">
+                <legend>Información de la Partida</legend>
+                <label for="nombreHeroe">Héroe:</label>
+                <input type="text" id="nombreHeroe" readonly>
+                <label for="nombreVillano">Villano:</label>
+                <input type="text" id="nombreVillano" readonly>
+                <label for="puntosVidaHeroe">Puntos de Vida del Héroe:</label>
+                <input type="number" id="puntosVidaHeroe" readonly>
+                <label for="puntosVidaVillano">Puntos de Vida del Villano:</label>
+                <input type="number" id="puntosVidaVillano" readonly>
+            </fieldset>
+        </form>
+        <h2>Desarrollo del Juego</h2>
+        
+    </section>
+    <div id="desarrollojuego">
+        <div id="turnos">
+            <h3>Turnos</h3>
+        </div>
+        <div id="imagenGanador">
+
+        </div>
+    </div>
+    <button id="lanzarDado" disabled>Lanzar Dado</button>
+    <div id="dado">
+    <img src="img/1.png" alt="resultado"> 
+    </div>
+    
+    
+<script src="js/main.js"></script>
+</main>
+<footer id="footer">
+    <p>
+        <strong>Aaron Salguero</strong> - Estudiante de la carrera
+        Desarrollador Full Stack.
+    </p>
+
+    <p class="disclaimer">
+        La mecánica y concepto de este ejercicio están inspirados en
+        ejemplos y prácticas desarrollados originalmente en otros
+        lenguajes de programación, adaptados para fines educativos.
+    </p>
+</footer>
+</body>
+</html>
+

@@ -1,0 +1,278 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg,#6093e4,#0f172a);
+    color:white;
+    min-height:100vh;
+}
+
+
+
+#cuerpo{
+    width:95%;
+    max-width:1400px;
+    margin:auto;
+    padding:20px;
+
+    display:grid;
+    grid-template-columns:350px 1fr;
+
+    grid-template-areas:
+        "header header"
+        "players datos"
+        "dado desarrollo";
+
+    gap:20px;
+}
+
+
+
+#juego{
+    grid-area:header;
+
+    background:linear-gradient(135deg,#241177,#eb6af7);
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(0,0,0,.4);
+}
+
+#juego h1{
+    text-align:center;
+    margin-bottom:15px;
+    font-size:2rem;
+}
+
+#juego h2{
+    margin-bottom:10px;
+}
+
+#juego p{
+    text-align:justify;
+    line-height:1.7;
+}
+
+
+#players,
+#datosGeneralesJuego,
+#desarrolloJuego,
+#dado{
+    background:#1e293b;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 0 15px rgba(0,0,0,.35);
+}
+
+
+
+#players{
+    grid-area:players;
+}
+
+#datosGeneralesJuego{
+    grid-area:datos;
+    
+    
+}
+#datosjuego{
+    background:#d3d9e2;
+}
+
+#dado{
+    grid-area:dado;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:20px;
+}
+
+fieldset{
+    border:2px solid #475569;
+    border-radius:10px;
+    padding:15px;
+}
+
+legend{
+    color:#facc15;
+    font-weight:bold;
+    padding:0 10px;
+}
+
+label{
+    display:block;
+    margin-top:10px;
+    margin-bottom:5px;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    background:#334155;
+    color:white;
+}
+
+input:focus{
+    outline:2px solid #818cf8;
+}
+
+
+
+button{
+    cursor:pointer;
+    border:none;
+    border-radius:10px;
+    padding:12px 20px;
+    font-size:1rem;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+#registrar{
+    width:100%;
+    margin-top:15px;
+    background:#22c55e;
+    color:white;
+}
+
+#registrar:hover{
+    background:#16a34a;
+}
+
+#lanzarDado{
+    width:100%;
+    background:#dc2626;
+    color:white;
+}
+
+#lanzarDado:hover{
+    background:#b91c1c;
+}
+
+#lanzarDado:disabled{
+    background:#64748b;
+    cursor:not-allowed;
+}
+
+
+
+#dado img{
+    width: 150px;
+    max-width:100%;
+    transition:0.3s;
+}
+
+#dado img:hover{
+    transform:scale(1.05);
+}
+
+
+
+#desarrollojuego{
+    margin-top:15px;
+    min-height:300px;
+    background:#0f172a;
+    border-radius:10px;
+    padding:15px;
+    border:1px solid #334155;
+    overflow-y:auto;
+
+    display:grid;
+    grid-template-columns: 1fr 250px;
+    gap: 10px;
+}
+
+#turnos{
+    overflow-y:auto;
+}
+
+#imagenGanador{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+#imagenGanador img{
+    max-width:100%;
+    height:auto;
+}
+
+#players h2,
+#datosGeneralesJuego h2,
+#desarrolloJuego h2{
+    margin-bottom:15px;
+    color:#facc15;
+}
+#footer{
+    margin-top:20px;
+    padding:20px;
+    background:linear-gradient(135deg,#050791,#4d08ec);
+    border-radius:15px;
+    text-align:center;
+    border-top:3px solid #475569;
+    color:#cbd5e1;
+}
+
+#footer p{
+    margin:5px 0;
+}
+
+#footer .disclaimer{
+    font-size:0.9rem;
+    color:#94a3b8;
+    font-style:italic;
+}
+
+
+@media (max-width:900px){
+
+    #cuerpo{
+        grid-template-columns:1fr;
+
+        grid-template-areas:
+            "header"
+            "players"
+            "datos"
+            "dado"
+            "desarrollo";
+    }
+
+    #dado{
+        align-items:center;
+    }
+}
+
+
+@media (max-width:600px){
+
+    #juego h1{
+        font-size:1.5rem;
+    }
+
+    #juego p{
+        font-size:0.95rem;
+    }
+
+    #dado img{
+        width:180px;
+    }
+
+    button{
+        width:100%;
+    }
+
+    #cuerpo{
+        width:100%;
+        padding:10px;
+    }
+}
